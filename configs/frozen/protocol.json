@@ -1,0 +1,7 @@
+{
+  "n_tasks": 200,
+  "K_values": [2, 3, 5, 10, 20],
+  "task_seed": 20261211,
+  "level": 0.9,
+  "sigma": {"bratu1d": 0.05, "jh": 0.2, "gelfand": 0.2, "bratu2d": 0.05}
+}

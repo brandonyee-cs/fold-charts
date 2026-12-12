@@ -1,0 +1,7 @@
+results/
+__pycache__/
+out/
+out_fresh/
+out_final/
+out_fresh_run.log
+data/ref_bratu2d_S11.npz
